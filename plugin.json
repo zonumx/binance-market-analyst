@@ -1,0 +1,19 @@
+{
+  "name": "binance-market-analyst",
+  "version": "3.0.0",
+  "description": "Analista de criptomonedas con indicadores técnicos y alertas de precio",
+  "main": "index.js",
+  "runtime": "node",
+  "skills": {
+    "default": {
+      "triggers": [
+        "analizar", "soporte", "resistencia", "escáner", "dashboard",
+        "tendencias", "profundidad", "oportunidades", "precio", "volumen",
+        "ganadores", "perdedores", "alerta", "mis alertas", "eliminar alerta",
+        "verificar alertas", "btc", "eth", "mercado"
+      ]
+    }
+  },
+  "author": "Athena",
+  "license": "MIT"
+}
